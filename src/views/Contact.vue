@@ -6,12 +6,13 @@
 				n: Piotr Pieprzyk
 			</p>
 			<p>e: piotr.pieprzyk.pp@gmail.com</p>
-			<p>t: +48 886 169 843</p>
 			<div class="links-holder">
 				<p>links:</p>
 				<a
 					data-cta="linkedin"
-					href="https://www.linkedin.com/in/piotr-pieprzyk-608164185/"
+					href="https://www.linkedin.com/in/piotr-pieprzyk"
+					target="_blank"
+					rel="noopener"
 				>
 					<img
 						src="@/assets/contact/linked_in.svg"
@@ -21,8 +22,23 @@
 					/>
 				</a>
 				<a
+					data-cta="github"
+					href="https://github.com/PiotrPieprzyk"
+					target="_blank"
+					rel="noopener"
+				>
+					<img
+						src="@/assets/contact/github.svg"
+						alt="GitHub"
+						width="26"
+						height="26"
+					/>
+				</a>
+				<a
 					data-cta="stackoverflow"
 					href="https://stackoverflow.com/users/story/14174739"
+					target="_blank"
+					rel="noopener"
 				>
 					<img
 						src="@/assets/contact/stackoverflow.svg"

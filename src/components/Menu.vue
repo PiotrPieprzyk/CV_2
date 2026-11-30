@@ -16,6 +16,9 @@
 			>
 		</div>
 		<div class="navigation-wrapper">
+			<a data-cta="github" href="https://github.com/PiotrPieprzyk" class="small"
+				>GitHub</a
+			>
 			<a
 				data-cta="stackoverflow"
 				href="https://stackoverflow.com/users/story/14174739"
@@ -24,7 +27,7 @@
 			>
 			<a
 				data-cta="linkedin"
-				href="https://www.linkedin.com/in/piotr-pieprzyk-608164185/"
+				href="https://www.linkedin.com/in/piotr-pieprzyk"
 				class="small"
 				>LinkedIn</a
 			>
