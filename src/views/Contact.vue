@@ -9,7 +9,10 @@
 			<p>t: +48 886 169 843</p>
 			<div class="links-holder">
 				<p>links:</p>
-				<a href="https://www.linkedin.com/in/piotr-pieprzyk-608164185/">
+				<a
+					data-cta="linkedin"
+					href="https://www.linkedin.com/in/piotr-pieprzyk-608164185/"
+				>
 					<img
 						src="@/assets/contact/linked_in.svg"
 						alt="LinkedIn"
@@ -17,7 +20,10 @@
 						height="30"
 					/>
 				</a>
-				<a href="https://stackoverflow.com/users/story/14174739">
+				<a
+					data-cta="stackoverflow"
+					href="https://stackoverflow.com/users/story/14174739"
+				>
 					<img
 						src="@/assets/contact/stackoverflow.svg"
 						alt="Stack Overflow"

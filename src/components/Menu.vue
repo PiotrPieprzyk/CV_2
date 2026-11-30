@@ -16,10 +16,14 @@
 			>
 		</div>
 		<div class="navigation-wrapper">
-			<a href="https://stackoverflow.com/users/story/14174739" class="small"
+			<a
+				data-cta="stackoverflow"
+				href="https://stackoverflow.com/users/story/14174739"
+				class="small"
 				>Stackoverflow</a
 			>
 			<a
+				data-cta="linkedin"
 				href="https://www.linkedin.com/in/piotr-pieprzyk-608164185/"
 				class="small"
 				>LinkedIn</a

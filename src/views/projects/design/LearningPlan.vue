@@ -6,6 +6,7 @@
 		<a
 			target="_blank"
 			class="design-project-holder"
+			data-cta="figma:learningplan"
 			href="https://www.figma.com/file/i4uXdFGzAzP36moOjVqRbp/PLAN?node-id=0%3A1"
 		>
 			<img
@@ -20,6 +21,7 @@
 				Link to
 				<a
 					target="_blank"
+					data-cta="figma:learningplan"
 					href="https://www.figma.com/file/i4uXdFGzAzP36moOjVqRbp/PLAN?node-id=0%3A1"
 					>Figma</a
 				>

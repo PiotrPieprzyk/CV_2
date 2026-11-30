@@ -122,21 +122,25 @@
 					<p>
 						<a
 							target="_blank"
+							data-cta="doc:longdevs-tobiasz-before"
 							href="https://drive.google.com/file/d/1elTDW_8gHRTonMwYHART4_fE47sb1utc/view?usp=sharing"
 							>Tobiasz_Before</a
 						><br />
 						<a
 							target="_blank"
+							data-cta="doc:longdevs-tobiasz-after"
 							href="https://drive.google.com/file/d/15Y0jJRN8qgVhwVjf4y6GjCcSk4Qq0Gmy/view?usp=sharing"
 							>Tobiasz_After</a
 						><br />
 						<a
 							target="_blank"
+							data-cta="doc:longdevs-mateusz-before"
 							href="https://drive.google.com/file/d/1Xgqx7Ec39Y8AxcKmnBsRHIJyFkwdE8bN/view?usp=sharing"
 							>Mateusz_Before</a
 						><br />
 						<a
 							target="_blank"
+							data-cta="doc:longdevs-mateusz-after"
 							href="https://drive.google.com/file/d/1HguYt8wNRwmrrc3KNxY3YvH-xkRr4qTx/view?usp=sharing"
 							>Mateusz_After</a
 						><br />
@@ -170,6 +174,7 @@
 						<router-link to="/about">About page</router-link><br />
 						<a
 							target="_blank"
+							data-cta="cv"
 							href="https://drive.google.com/file/d/1tnODAx9MTdGeZk8ZiA31olRFNbHY-iOC/view?usp=sharing"
 							>CV</a
 						>

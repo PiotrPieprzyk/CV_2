@@ -6,6 +6,7 @@
 		<a
 			target="_blank"
 			class="design-project-holder"
+			data-cta="figma:longdevs"
 			href="https://www.figma.com/file/1HslhI3X3ZNU8MKFJL4AC2/LongDevs.pl?node-id=0%3A1"
 		>
 			<img
@@ -20,6 +21,7 @@
 				Link to
 				<a
 					target="_blank"
+					data-cta="figma:longdevs"
 					href="https://www.figma.com/file/1HslhI3X3ZNU8MKFJL4AC2/LongDevs.pl?node-id=0%3A1"
 					>Figma</a
 				>

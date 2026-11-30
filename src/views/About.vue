@@ -19,6 +19,7 @@
 				<a
 					target="_blank"
 					class="cv-holder"
+					data-cta="cv"
 					href="https://drive.google.com/file/d/1tnODAx9MTdGeZk8ZiA31olRFNbHY-iOC/view?usp=sharing"
 				>
 					<h3 class="text-holder bold">Download CV</h3>
@@ -31,7 +32,12 @@
 		</h4>
 		<p class="mb-6">
 			The full list of skills can be found on the
-			<a target="_blank" href="https://roadmap.sh/u/piotrpieprzyk">roadmap</a>
+			<a
+				target="_blank"
+				data-cta="roadmap"
+				href="https://roadmap.sh/u/piotrpieprzyk"
+				>roadmap</a
+			>
 			webpage.
 		</p>
 		<div class="d-grid grid-col-4">

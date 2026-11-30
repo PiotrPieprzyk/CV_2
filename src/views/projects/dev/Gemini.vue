@@ -200,6 +200,7 @@
 					<p>
 						<router-link to="/about">About page</router-link><br />
 						<a
+							data-cta="cv"
 							href="https://drive.google.com/file/d/1tnODAx9MTdGeZk8ZiA31olRFNbHY-iOC/view?usp=sharing"
 							>CV</a
 						>
