@@ -73,7 +73,7 @@ export default [
 			"AWS EC2 & RDS",
 			"Jest & Vitest"
 		],
-		caseUrl: null,
+		caseUrl: "https://case.ttt.piotrpieprzyk.com/",
 		codeUrl: "https://github.com/PiotrPieprzyk/tic-tac-toe-game-with-server"
 	}
 ];
