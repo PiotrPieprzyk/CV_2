@@ -16,7 +16,12 @@
 				</p>
 			</div>
 			<div class="col-4 col-md-2">
-				<a target="_blank" class="cv-holder" href="/Piotr-Pieprzyk-CV.pdf">
+				<a
+					target="_blank"
+					class="cv-holder"
+					data-cta="cv"
+					href="/Piotr-Pieprzyk-CV.pdf"
+				>
 					<h3 class="text-holder bold">Download CV</h3>
 					<img :src="CvImage" alt="CV preview" width="1072" height="536" />
 				</a>
@@ -27,7 +32,12 @@
 		</h4>
 		<p class="mb-6">
 			The full list of skills can be found on the
-			<a target="_blank" href="https://roadmap.sh/u/piotrpieprzyk">roadmap</a>
+			<a
+				target="_blank"
+				data-cta="roadmap"
+				href="https://roadmap.sh/u/piotrpieprzyk"
+				>roadmap</a
+			>
 			webpage.
 		</p>
 		<div class="d-grid grid-col-4">

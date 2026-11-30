@@ -9,6 +9,7 @@
 			<div class="links-holder">
 				<p>links:</p>
 				<a
+					data-cta="linkedin"
 					href="https://www.linkedin.com/in/piotr-pieprzyk"
 					target="_blank"
 					rel="noopener"
@@ -21,6 +22,7 @@
 					/>
 				</a>
 				<a
+					data-cta="github"
 					href="https://github.com/PiotrPieprzyk"
 					target="_blank"
 					rel="noopener"
@@ -33,6 +35,7 @@
 					/>
 				</a>
 				<a
+					data-cta="stackoverflow"
 					href="https://stackoverflow.com/users/story/14174739"
 					target="_blank"
 					rel="noopener"

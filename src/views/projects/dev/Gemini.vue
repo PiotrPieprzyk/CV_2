@@ -200,6 +200,7 @@
 					<p>
 						<router-link to="/about">About page</router-link><br />
 						<a
+							data-cta="cv"
 							href="/Piotr-Pieprzyk-CV.pdf"
 							>CV</a
 						>

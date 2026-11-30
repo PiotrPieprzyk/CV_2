@@ -21,13 +21,18 @@
 					v-if="project.caseUrl"
 					class="case-link bold"
 					:href="project.caseUrl"
+					:data-cta="`case:${project.slug}`"
 					target="_blank"
 					rel="noopener"
 					>Read the case study →</a
 				>
 				<p v-else class="coming-soon">Case study coming soon</p>
 				<p v-if="project.codeUrl">
-					<a :href="project.codeUrl" target="_blank" rel="noopener"
+					<a
+						:href="project.codeUrl"
+						:data-cta="`code:${project.slug}`"
+						target="_blank"
+						rel="noopener"
 						>Source code on GitHub</a
 					>
 				</p>

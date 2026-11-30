@@ -6,6 +6,7 @@
 		<a
 			target="_blank"
 			class="design-project-holder"
+			data-cta="figma:inteligentlearning"
 			href="https://www.figma.com/file/qfoH0tsbC1dxBgV6nEMQoD/Inteligent-Learning"
 		>
 			<img
@@ -20,6 +21,7 @@
 				Link to
 				<a
 					target="_blank"
+					data-cta="figma:inteligentlearning"
 					href="https://www.figma.com/file/qfoH0tsbC1dxBgV6nEMQoD/Inteligent-Learning"
 					>Figma</a
 				>
